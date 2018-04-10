@@ -10,4 +10,4 @@ In the first week of the development, basic popup window was made in order to or
 ![first GUI](https://github.com/VaidotasRu/not-wildfire/blob/master/misc/first_GUI.png)
 
 ### Technologies used for an extension
-not-wildfire is coded on vanilla [javascript](https://en.wikipedia.org/wiki/JavaScript) and basic HTML/CSS for a layout. It also uses [background pages](https://developer.chrome.com/extensions/background_pages) of the extension for continues operation in the background. 
+not-wildfire is coded on vanilla [javascript](https://en.wikipedia.org/wiki/JavaScript) and basic HTML/CSS for a layout. It also uses [background pages](https://developer.chrome.com/extensions/background_pages) of the extension for continuing operation in the background. 

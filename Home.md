@@ -1,5 +1,5 @@
 ## not-wildfire
-**not-Wildfire** is an open source [google chrome](https://en.wikipedia.org/wiki/Google_Chrome)extension, allowing user to automatize various tasks by recording his actions and replaying them afterwards. Project is being made as an university project for [Kaunas University of Technology](https://en.wikipedia.org/wiki/Kaunas_University_of_Technology). Currently project is in early-mid stage of development. 
+**not-Wildfire** is an open source [google chrome](https://en.wikipedia.org/wiki/Google_Chrome) extension, allowing user to automatize various tasks by recording his actions and replaying them afterwards. Project is being made as an university project for [Kaunas University of Technology](https://en.wikipedia.org/wiki/Kaunas_University_of_Technology). Currently project is in early-mid stage of development. 
 
 ***
 
